@@ -1,0 +1,6 @@
+{
+  "name": "skill-mcp-audit",
+  "version": "0.1.0",
+  "description": "Read-only pre-install audit of an agent Skill, MCP server, or plugin. Reports only High or Critical contract violations with 3 file:line evidence items each.",
+  "skills": "./skills"
+}

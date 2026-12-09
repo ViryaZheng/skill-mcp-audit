@@ -1,0 +1,13 @@
+{
+  "name": "skill-mcp-audit",
+  "owner": {
+    "name": "ViryaZheng"
+  },
+  "plugins": [
+    {
+      "name": "skill-mcp-audit",
+      "source": "./",
+      "description": "Read-only pre-install audit of an agent Skill, MCP server, or plugin (/skill-mcp-audit)."
+    }
+  ]
+}
